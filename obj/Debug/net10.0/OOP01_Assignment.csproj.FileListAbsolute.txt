@@ -1,0 +1,15 @@
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\bin\Debug\net10.0\OOP01_Assignment.exe
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\bin\Debug\net10.0\OOP01_Assignment.deps.json
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\bin\Debug\net10.0\OOP01_Assignment.runtimeconfig.json
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\bin\Debug\net10.0\OOP01_Assignment.dll
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\bin\Debug\net10.0\OOP01_Assignment.pdb
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_Assignment.AssemblyInfoInputs.cache
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_Assignment.AssemblyInfo.cs
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_Assignment.dll
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\refint\OOP01_Assignment.dll
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_Assignment.pdb
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_Assignment.genruntimeconfig.cache
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\ref\OOP01_Assignment.dll
+C:\Users\ahmed\Downloads\OOP01_Assignment\OOP01_Assignment\obj\Debug\net10.0\OOP01_As.3BB96382.Up2Date
